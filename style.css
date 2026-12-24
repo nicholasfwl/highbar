@@ -50,7 +50,7 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-r
 .page .contents ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 32px; }
 .page .contents li { margin: 0; break-inside: avoid; }
 .contents a { display: inline-flex; align-items: center; min-height: 36px; }
-main { padding-bottom: 56px; }
+main.page { padding-bottom: 56px; }
 .home main { padding-bottom: 0; }
 
 footer { border-top: 1px solid var(--line); font-size: 15px; }
