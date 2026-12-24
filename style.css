@@ -41,6 +41,15 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-r
 .page li + li { margin-top: 6px; }
 .page .lead { font-size: 19px; }
 .page a { overflow-wrap: anywhere; }
+.page h3 { font-size: 17px; line-height: 1.4; margin-top: 20px; }
+.page h3 + p { margin-top: 4px; }
+.page .date { color: var(--grey); font-size: 15px; margin-top: 0; }
+.card { background: #F2F2F7; border-radius: 16px; padding: 20px 22px; margin-top: 20px; }
+.card h2 { margin-top: 0; }
+.contents { margin-top: 28px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+.page .contents ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 32px; }
+.page .contents li { margin: 0; break-inside: avoid; }
+.contents a { display: inline-flex; align-items: center; min-height: 36px; }
 main { padding-bottom: 56px; }
 .home main { padding-bottom: 0; }
 
@@ -57,5 +66,6 @@ footer span { display: inline-flex; align-items: center; min-height: 44px; }
   .pitch .status { margin-top: 20px; }
   .phone { height: 430px; margin: 0 auto; }
   .three { grid-template-columns: 1fr; gap: 28px; padding-top: 44px; padding-bottom: 48px; }
+  .page .contents ul { columns: 1; }
   .page h1 { font-size: 36px; padding-top: 12px; }
 }
